@@ -1,0 +1,11 @@
+# Ignore compiled C++ executables and debugger files.
+*.exe
+*.out
+
+# Ignore object files produced during compilation.
+*.o
+*.obj
+
+# Ignore editor and operating-system temporary files.
+.vscode/
+.DS_Store
